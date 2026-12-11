@@ -6,11 +6,6 @@ must have up/down arrows bound to gameplay/menu up, and enter bound to confirm
 ## Usage
 ydotool should install a systemd service, you can enable it with `systemctl --user ydotool.service`  
 then you can just exec any of the scripts using whatever global hotkeys your graphical environment allows   
-- on x11 this is easy
-- if wayland  
-  - kde is easy, just add the script(s) to your keybinds  
-  - gnome impossible? idk   
-  - if you use window manager I trust you can figure it out
 
 fullgamereset.sh will reset and then delete the first save file, before using execute `titlescreen` or `overworld` into the console. 
 - Backup any saves you care about, its never messed up for me, but you never know 
